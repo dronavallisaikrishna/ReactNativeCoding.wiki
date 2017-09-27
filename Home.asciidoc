@@ -1,0 +1,2 @@
+Welcome to the ReactNativeCoding wiki!
+This documentation might help you in installing and understanding the Application.
